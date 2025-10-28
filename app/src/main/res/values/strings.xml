@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fruits</string>
+    <string name="o">Orange</string>
+    <string name="or">Calories: 37</string>
+
+    <string name="p">Pomme</string>
+    <string name="pm">Calories: 37</string>
+
+    <string name="b">Banane</string>
+    <string name="bn">Calories: 37</string>
+
+    <string name="nameListe">Liste des fruits</string>
+</resources>
